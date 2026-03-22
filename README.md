@@ -22,4 +22,4 @@ node_filesystem_avail_bytes{mountpoint="/",fstype!~"tmpfs|devtmpfs|overlay|squas
 ![Задание 3](/pic/pic04.png)  
 
 ### Задание 4:  
-[json model](https://github.com/goosecompote/10-monitoring-03-grafana/json.model)  
+[json model](https://github.com/goosecompote/10-monitoring-03-grafana/blob/main/json.model)  
